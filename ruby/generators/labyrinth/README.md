@@ -6,7 +6,7 @@ The variation here picks a random space and adds it as a starting point to the
 adding adjacent squares not in the map to the "frontier" list, and repeats
 until there are no more frontier squares.
 
-## Elixir Versions
+## Ruby Versions
 
 **labyrinth.rb**
 
